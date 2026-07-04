@@ -1,6 +1,8 @@
 spring:
   datasource:
-    url: jdbc:${MYSQL_ADDON_URI}
+    url: jdbc:mysql://localhost:3306/placement_portal
+    username: root
+    password: your_mysql_password
     driver-class-name: com.mysql.cj.jdbc.Driver
 
   jpa:
@@ -21,8 +23,8 @@ springdoc:
 
 app:
   jwt:
-    secret: ${JWT_SECRET:mysuperplacementportal2026runrunrunrun}
+    secret: mysuperplacementportal2026runrunrunrun
     expiration-ms: 86400000
 
 server:
-  port: ${PORT:8080}
+  port: 8080
