@@ -358,15 +358,15 @@ npm run dev
 
 # 👨‍💻 Author
 
-## Anubhaba Swain
+## Dharani Gokarla
 
-### B.Tech in Information Technology || KIIT UNIVERSITY
+### B.Tech in Information Technology || Vishnu Institute of Technology.
 
 🔗 LinkedIn  
-https://www.linkedin.com/in/anubhaba-swain-695a7b176
+https://www.linkedin.com/in/dharani-gokarla 
 
 💻 GitHub  
-https://github.com/swain2003
+https://github.com/Dharanigokarla165
 
 ---
 
